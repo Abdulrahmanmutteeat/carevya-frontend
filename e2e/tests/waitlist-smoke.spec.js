@@ -8,7 +8,7 @@ test('waitlist page opens the Join the Waitlist form with its fields', async ({ 
 
   const dialog = page.getByRole('dialog');
   await expect(dialog).toBeVisible();
-  await expect(page.getByRole('heading', { name: 'Join the Waitlist' })).toBeVisible();
+  await expect(page.getByRole('heading', { name: 'Join the Waitlist NOPE' })).toBeVisible();
 
   // The form fields are on screen
   await expect(page.getByPlaceholder('Full Name')).toBeVisible();
